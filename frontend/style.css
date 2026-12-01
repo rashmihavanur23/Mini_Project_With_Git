@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf0f8;
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #aaa;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+input {
+    padding: 10px;
+    width: 65%;
+}
+
+button {
+    padding: 10px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    margin-top: 15px;
+    padding: 8px;
+    background: #eee;
+    display: flex;
+    justify-content: space-between;
+}
