@@ -59,3 +59,12 @@ async function deleteTask(id) {
 }
 
 loadTasks();
+
+loadTasks();
+
+
+document.getElementById("taskInput").addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        addTask();
+    }
+});
