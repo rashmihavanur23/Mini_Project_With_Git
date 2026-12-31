@@ -1,4 +1,4 @@
-const API = "http://localhost:5000/tasks";
+const API = "/tasks";
 
 async function loadTasks() {
     const response = await fetch(API);
