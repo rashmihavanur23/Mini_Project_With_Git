@@ -32,5 +32,12 @@ def delete_task(task_id):
     tasks[:] = [t for t in tasks if t["id"] != task_id]
     return "", 204
 
+from flask import send_from_directory
+
+@app.get("/")
+@app.get("/<path:name>")
+def frontend(name="index.html"):
+    return send_from_directory("../frontend", name)
+    
 if __name__ == "__main__":
     app.run(port=5000)
