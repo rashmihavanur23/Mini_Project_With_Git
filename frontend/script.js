@@ -1,8 +1,5 @@
 const API = "/tasks";
 
-span.textContent = (task.completed ? "✅ " : "") + task.title;
-remove.textContent = "Remove";
-
 async function loadTasks() {
     const response = await fetch(API);
     const tasks = await response.json();
@@ -14,7 +11,7 @@ async function loadTasks() {
         const li = document.createElement("li");
 
         const span = document.createElement("span");
-        span.textContent = task.title;
+        span.textContent = (task.completed ? "✅ " : "") + task.title;
 
         if (task.completed) {
             span.style.textDecoration = "line-through";
@@ -25,7 +22,7 @@ async function loadTasks() {
         done.onclick = () => completeTask(task.id);
 
         const remove = document.createElement("button");
-        remove.textContent = "X";
+        remove.textContent = "Remove";
         remove.onclick = () => deleteTask(task.id);
 
         li.append(span, done, remove);
@@ -62,9 +59,6 @@ async function deleteTask(id) {
 }
 
 loadTasks();
-
-loadTasks();
-
 
 document.getElementById("taskInput").addEventListener("keydown", function(event) {
     if (event.key === "Enter") {
