@@ -1,5 +1,8 @@
 const API = "/tasks";
 
+span.textContent = (task.completed ? "✅ " : "") + task.title;
+remove.textContent = "Remove";
+
 async function loadTasks() {
     const response = await fetch(API);
     const tasks = await response.json();
